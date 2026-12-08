@@ -80,9 +80,9 @@ export const translations = {
         {
           href:"https://nexuusops.netlify.app/",
           image: "/img/nexusops.png",
-          judul: "NexusOps",
-          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
-          desc: "An internal operations and intelligence platform designed to extract data with AI to summarize project updates, action items, incident root causes, post-mortem drafts, and blocker escalations.",  
+          judul: "Nexus Ops",
+          tech: "Next JS · TypeScript · Node JS · MySQL · Tailwind CSS · AI Integration",
+          desc: "An AI based system designed to extract operational data and automate project summaries, action items, root cause analyses, post mortem drafts and blocker escalations.",  
         },
         {
           href:"https://asosiasisampah.co.id/",
@@ -98,9 +98,13 @@ export const translations = {
           tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
           desc: "An internal corporate platform designed to streamline member data management, savings and loan transactions, and financial reporting for employee cooperatives.",  
         },
-
-        
-        
+        {
+          href:"https://pos-chatbot.netlify.app/",
+          image: "/img/nexpos.jpg",
+          judul: "Nexpos",
+          tech: "Next JS · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          desc: "An AI based Point of Sale chatbot developed to automate realtime stock checks, revenue reporting, transaction anomaly audits, invoice tracking and retail SOP assistance.",  
+        },
       ]
     }
   },
@@ -125,7 +129,7 @@ export const translations = {
           role: "Fullstack Development - Bimasakti Seluler Indonesia, PT (Fulltime Remote)",
           period: "Sep 2024 - Mei 2026",
           description: [
-            "Memeilihara, meningkatkan, dan mengoptimalkan kinerja platform e-commerce anak Tabuku, khususnya dalam pemuatan data, untuk memastikan pengalaman pengguna yang stabil dan responsif.",
+            "Memelihara, meningkatkan, dan mengoptimalkan kinerja platform e-commerce anak Tabuku, khususnya dalam pemuatan data, untuk memastikan pengalaman pengguna yang stabil dan responsif.",
             "Memberikan dukungan teknis dan mengembangkan modul **Simpro (System Management Project)**, sistem terintegrasi untuk mengelola aktivitas lintas divisi, meningkatkan efisiensi operasional, transparansi, dan kontrol dokumen.",
             "Mengembangkan dan memelihara sistem manajemen anggaran internal untuk mendukung pengajuan, persetujuan, dan pemantauan anggaran operasional secara real-time antara kantor cabang dan kantor pusat.",
             "Mengelola dan mengoptimalkan sistem basis data untuk meningkatkan kinerja, memastikan akurasi data, dan menjaga integritas data di seluruh aplikasi.",
@@ -184,9 +188,9 @@ export const translations = {
         {
           href: "https://nexuusops.netlify.app/",
           image: "/img/nexusops.png",
-          judul: "NexusOps",
+          judul: "Nexus Ops",
           tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
-          desc: "Platform operasional dan intelijen internal yang dirancang untuk mengekstrak data dengan AI guna meringkas pembaruan proyek, action item, akar masalah insiden, draf post-mortem, serta eskalasi blocker.",
+          desc: "Sistem berbasis AI yang dirancang untuk mengekstrak data operasional serta mengotomatiskan ringkasan proyek, action item, analisis akar masalah, draf post mortem, dan eskalasi hambatan (blocker)",
         },
         {
           href: "https://asosiasisampah.co.id/",
@@ -201,6 +205,13 @@ export const translations = {
           judul: "Kopaci",
           tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
           desc: "Platform internal perusahaan yang dirancang untuk menyederhanakan pengelolaan data anggota, transaksi simpan pinjam, serta pelaporan keuangan bagi koperasi karyawan.",
+        },
+        {
+          href:"https://pos-chatbot.netlify.app/",
+          image: "/img/nexpos.jpg",
+          judul: "Nexpos",
+          tech: "Next JS · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          desc: "Chatbot Point of Sale berbasis AI yang dikembangkan untuk mengotomatiskan pengecekan stok realtime, pelaporan omzet, audit anomali transaksi, pelacakan invoice dan bantuan SOP ritel",  
         },
       ]
     }
