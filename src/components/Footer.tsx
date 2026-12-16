@@ -158,7 +158,7 @@ export function Footer({ t }: FooterProps) {
               </div>
             </div>
           </div>
-          <div className="md:col-span-2 space-y-4">
+          <div className="md:col-span-4 space-y-4">
             <p className="text-gray-500 mb-4 text-xs uppercase tracking-widest">{t?.titlenav}</p>
             <ul className="space-y-4">
               <li><a href="#about-me" className="text-gray-300 hover:text-white transition-colors" data-hover="true">About</a></li>

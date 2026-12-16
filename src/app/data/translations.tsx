@@ -11,6 +11,55 @@ export const translations = {
       greeting: "Hi, I’m",
       name: "Dhymas Nanda",
       description: "Software Engineer with 3+ years of experience focusing on scalable backend architectures and secure web applications. Continuously growing in modern fullstack development and AI integrations to transform complex business requirements into efficient digital products.",
+
+      terminal: {
+        header: "dhymasnanda@prod — ssh",
+        hint: "Click a command",
+
+        commands: {
+          whoami: "whoami",
+          stack: "stack",
+          metrics: "metrics",
+          ping: "ping",
+        },
+
+        whoami: {
+          title: "whoami",
+          engineer: "Dhymas Nanda",
+          focus: "Backend Engineer",
+          technologies: "Laravel · Node.js · CodeIgniter",
+          specialization: "Enterprise & ERP Systems & E-commerce",
+          experience: "3+ years production",
+          location: "Bekasi, Indonesia",
+        },
+
+        stack: {
+          title: "[ Technical Stack ]",
+          backend: "Laravel, PHP, Node.js, Bun",
+          database: "MySQL, PostgreSQL",
+          frontend: "React, Next.js, JavaScript",
+          tools: "Git, REST API, Apache",
+          status: "Continuously learning",
+        },
+
+        metrics: {
+          title: "[ Development Metrics ]",
+          experience: "3+ years",
+          projects: "10+ Projects Delivered",
+          focus: "Backend Development",
+          architecture: "Scalable Applications",
+          status: "Building Digital Products",
+        },
+
+        ping: {
+          title: "[ Connection Status ]",
+          backend: "Backend systems operational",
+          api: "API services ready",
+          database: "Database connection ready",
+          response: "Available",
+          ready: "Ready to build something great",
+        },
+      },
     },
     stack: { 
       greeting: "Stack",
@@ -243,9 +292,58 @@ export const translations = {
       experience: "Pengalaman",
     },
     hero: {
-      greeting: "Hello, Saya",
+      greeting: "Halo, Saya",
       name: "Dhymas Nanda",
-      description: "Software Engineer dengan pengalaman 3+ tahun yang berfokus pada arsitektur backend yang skalabel dan aplikasi web yang aman. Terus berkembang dalam pengembangan fullstack modern serta integrasi AI untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien.",
+      description: "Software Engineer dengan pengalaman lebih dari 3 tahun yang berfokus pada arsitektur backend yang scalable dan aplikasi web yang aman. Terus mengembangkan kemampuan fullstack modern dan integrasi AI untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien.",
+
+      terminal: {
+        header: "dhymasnanda@prod — ssh",
+        hint: "Klik sebuah perintah",
+
+        commands: {
+          whoami: "whoami",
+          stack: "stack",
+          metrics: "metrics",
+          ping: "ping",
+        },
+
+        whoami: {
+          title: "whoami",
+          engineer: "Dhymas Nanda",
+          focus: "Backend Engineer",
+          technologies: "Laravel · Node.js · CodeIgniter",
+          specialization: "Enterprise & ERP Systems & E-commerce",
+          experience: "3+ tahun pengalaman produksi",
+          location: "Bekasi, Indonesia",
+        },
+
+        stack: {
+          title: "[ Tech Stack ]",
+          backend: "Laravel, PHP, Node.js, Bun",
+          database: "MySQL, PostgreSQL",
+          frontend: "React, Next.js, JavaScript",
+          tools: "Git, REST API, Apache",
+          status: "Terus belajar dan berkembang",
+        },
+
+        metrics: {
+          title: "[ Metrik Pengembangan ]",
+          experience: "3+ tahun",
+          projects: "10+ Proyek Diselesaikan",
+          focus: "Backend Development",
+          architecture: "Aplikasi Scalable",
+          status: "Membangun Produk Digital",
+        },
+
+        ping: {
+          title: "[ Status Koneksi ]",
+          backend: "Sistem backend beroperasi",
+          api: "Layanan API siap",
+          database: "Koneksi database siap",
+          response: "Tersedia",
+          ready: "Siap membangun sesuatu yang hebat",
+        },
+      },
     },
     stack: { 
       greeting: "Perangkat",
