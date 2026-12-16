@@ -34,10 +34,10 @@ export const translations = {
         },
 
         stack: {
-          title: "[ Technical Stack ]",
-          backend: "Laravel, PHP, Node.js, Bun",
+          title: "Technical Stack",
+          backend: "Laravel, PHP Native, Node Js, CodeIgniter",
           database: "MySQL, PostgreSQL",
-          frontend: "React, Next.js, JavaScript",
+          frontend: "React, Next Js, Bootstrap, Tailwind CSS",
           tools: "Git, REST API, Apache",
           status: "Continuously learning",
         },
@@ -52,7 +52,7 @@ export const translations = {
         },
 
         ping: {
-          title: "[ Connection Status ]",
+          title: "Connection Status",
           backend: "Backend systems operational",
           api: "API services ready",
           database: "Database connection ready",
@@ -311,23 +311,23 @@ export const translations = {
           title: "whoami",
           engineer: "Dhymas Nanda",
           focus: "Backend Engineer",
-          technologies: "Laravel · Node.js · CodeIgniter",
+          technologies: "Laravel · Node Js · CodeIgniter",
           specialization: "Enterprise & ERP Systems & E-commerce",
           experience: "3+ tahun pengalaman produksi",
           location: "Bekasi, Indonesia",
         },
 
         stack: {
-          title: "[ Tech Stack ]",
-          backend: "Laravel, PHP, Node.js, Bun",
+          title: "Tech Stack",
+          backend: "Laravel, PHP Native, Node Js, CodeIgniter",
           database: "MySQL, PostgreSQL",
-          frontend: "React, Next.js, JavaScript",
+          frontend: "React, Next Js, Bootstrap, Tailwind CSS",
           tools: "Git, REST API, Apache",
           status: "Terus belajar dan berkembang",
         },
 
         metrics: {
-          title: "[ Metrik Pengembangan ]",
+          title: "Metrik Pengembangan",
           experience: "3+ tahun",
           projects: "10+ Proyek Diselesaikan",
           focus: "Backend Development",
@@ -336,7 +336,7 @@ export const translations = {
         },
 
         ping: {
-          title: "[ Status Koneksi ]",
+          title: "Status Koneksi",
           backend: "Sistem backend beroperasi",
           api: "Layanan API siap",
           database: "Koneksi database siap",
