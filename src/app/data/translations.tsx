@@ -35,9 +35,9 @@ export const translations = {
 
         stack: {
           title: "Technical Stack",
-          backend: "Laravel, PHP Native, Node Js, CodeIgniter",
+          backend: "Laravel, PHP Native, Node.js, CodeIgniter",
           database: "MySQL, PostgreSQL",
-          frontend: "React, Next Js, Bootstrap, Tailwind CSS",
+          frontend: "React, Next.js, Bootstrap, Tailwind CSS",
           tools: "Git, REST API, Apache",
           status: "Continuously learning",
         },
@@ -69,7 +69,7 @@ export const translations = {
     about: {
       greeting: "Profile",
       title: "Engineer delivering reliable end to end digital products.",
-      description: "I am a Software Engineer based in Bekasi with over 3 years of experience in the IT industry across software houses, healthcare, IT consulting, and infrastructure. My core focus is backend development using Laravel, CodeIgniter, and Node Js, while expanding into modern fullstack development and AI integrations to turn complex business requirements into efficient, scalable digital products.\n\nMy track record includes developing SmartERP, online registration platforms for regional hospitals, cooperative applications, e-commerce, project management systems, and internal budget management. Across every project, I handle the end to end development lifecycle from requirements analysis, database architecture design, feature development, and API integrations to maintenance and performance optimization in production.\n\nTo me, building digital products with different programming languages or frameworks is not a barrier. The key lies in analyzing complex business needs and turning them into reliable, secure systems that make users' work easier.",
+      description: "I am a Software Engineer based in Bekasi with over 3 years of experience in the IT industry across software houses, healthcare, IT consulting, and infrastructure. My core focus is backend development using Laravel, CodeIgniter, and Node.js, while expanding into modern fullstack development and AI integrations to turn complex business requirements into efficient, scalable digital products.\n\nMy track record includes developing SmartERP, online registration platforms for regional hospitals, cooperative applications, e-commerce, project management systems, and internal budget management. Across every project, I handle the end to end development lifecycle from requirements analysis, database architecture design, feature development, and API integrations to maintenance and performance optimization in production.\n\nTo me, building digital products with different programming languages or frameworks is not a barrier. The key lies in analyzing complex business needs and turning them into reliable, secure systems that make users' work easier.",
       infoCards: [
         {
           id: "experience",
@@ -140,7 +140,7 @@ export const translations = {
             "Monitored and provided technical support to resolve issues on corporate entity websites built using WordPress CMS.",
             "Collaborated with developers and third party vendors to maintain IT infrastructure so recurring problem are prevented, while continuously tracking bugs via a ticketing system to support new feature development and system optimization reporting."
           ],
-          tech: "PHP MVC PDO · PHP Native · Codeigniter · Next.js · Bootstrap · Tailwind Css · Jquery · Javascript · Mysql · Wordpress · Github · API Integration"
+          tech: "PHP MVC PDO · PHP Native · Codeigniter · Next.js · Bootstrap · Tailwind Css · jQuery · Javascript · Mysql · Wordpress · Github · API Integration"
         },
         {
           role: "IT Software Development - Abudisa Perkasa Indonesia, (Fulltime Remote)",
@@ -151,7 +151,7 @@ export const translations = {
             "Enhanced database efficiency and reliability through continuous monitoring, maintenance, and optimization efforts, supporting accurate data management and stable application performance.",
             "Collaborated with developers and third party vendors to maintain IT infrastructure so recurring problem are prevented, while continuously tracking bugs via a ticketing system to support new feature development and system optimization reporting."
           ],
-          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · Jquery · Mysql · Github"
+          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · jQuery · Mysql · Github"
         },
         {
           role: "Fullstack Development - Freelance (Onsite) / Fulltime Remote",
@@ -162,7 +162,7 @@ export const translations = {
             "Conducted requirements analysis and optimized the web based system for the EDUMAS public complaint platform to improve service performance and user experience.",
             "Built the Sisdokes (Medical and Health Information System) West Sumatra website based on established, well structured, and accessible UI design specifications for both operators and the public. The system was designed to centralize the recording and regional monitoring of COVID-19 cases across regencies and cities throughout West Sumatra. The website encompasses functional interface pages, structured regional data-entry and update workflows, and case data recapitulation displays to help stakeholders monitor field developments faster, more accurately and in an integrated manner."
           ],
-          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · Jquery · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
+          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · jQuery · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
         },
         {
           role: "Programmer - Galeri Teknologi Bersama,",
@@ -173,7 +173,7 @@ export const translations = {
             "Integrated REST APIs to seamlessly connect the software system with the print queue numbering system.",
             "Automated PDF reporting processes and conducted rigorous application testing to guarantee high quality releases."
           ],
-          tech: "PHP · Codeigniter · Node Js · Custom Design · Bootstrap · Javascript · Mysql · RESTful API · Gitlab"
+          tech: "PHP · Codeigniter · Node.js · Custom Design · Bootstrap · Javascript · Mysql · RESTful API · Gitlab"
         }
       ]
     },
@@ -186,35 +186,35 @@ export const translations = {
           href:"https://tabuku.id/",
           image: "/img/tabuku.jpg",
           judul: "Tabuku",
-          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL · Custom Design",
+          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL · Custom Design",
           desc: "An integrated children's book e-commerce platform designed to streamline product management, order processing, and digital transactions efficiently.",  
         },
         {
           href:"https://nexuusops.netlify.app/",
           image: "/img/nexusops.png",
           judul: "Nexus Ops",
-          tech: "Next JS · TypeScript · Node JS · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
           desc: "An AI based system designed to extract operational data and automate project summaries, action items, root cause analyses, post mortem drafts and blocker escalations.",  
         },
         {
           href:"https://asosiasisampah.co.id/",
           image: "/img/web-apsi.png",
           judul: "APSI",
-          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL",
+          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL",
           desc: "A web based information system as well as a sales and inventory management platform designed for recycling businesses. The system streamlines stock management, sales transactions, and inventory tracking, enabling business owners to manage their operations more efficiently. By providing centralized data management and operational reporting, the platform helps improve inventory accuracy, optimize business processes, and support informed decision-making. This project demonstrates the development of a functional and user friendly solution tailored to the needs of the recycling industry.",  
         },
         {
           href:"https://kopaci-or-id.netlify.app/",
           image: "/img/kopaci.jpg",
           judul: "Kopaci",
-          tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
+          tech: "Next.js · PHP Native · MySQL · jQuery · Javascript · Tailwind CSS · Bootstrap",
           desc: "An internal corporate platform designed to streamline member data management, savings and loan transactions, and financial reporting for employee cooperatives.",  
         },
         {
           href:"https://pos-chatbot.netlify.app/",
           image: "/img/nexpos.jpg",
           judul: "Nexpos",
-          tech: "Next JS · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI Integration",
           desc: "An AI based Point of Sale chatbot developed to automate realtime stock checks, revenue reporting, transaction anomaly audits, invoice tracking and retail SOP assistance.",  
         },
       ]
@@ -311,7 +311,7 @@ export const translations = {
           title: "whoami",
           engineer: "Dhymas Nanda",
           focus: "Backend Engineer",
-          technologies: "Laravel · Node Js · CodeIgniter",
+          technologies: "Laravel · Node.js · CodeIgniter",
           specialization: "Enterprise & ERP Systems & E-commerce",
           experience: "3+ tahun pengalaman produksi",
           location: "Bekasi, Indonesia",
@@ -319,9 +319,9 @@ export const translations = {
 
         stack: {
           title: "Tech Stack",
-          backend: "Laravel, PHP Native, Node Js, CodeIgniter",
+          backend: "Laravel, PHP Native, Node.js, CodeIgniter",
           database: "MySQL, PostgreSQL",
-          frontend: "React, Next Js, Bootstrap, Tailwind CSS",
+          frontend: "React, Next.js, Bootstrap, Tailwind CSS",
           tools: "Git, REST API, Apache",
           status: "Terus belajar dan berkembang",
         },
@@ -353,7 +353,7 @@ export const translations = {
     about: {
       greeting: "Tentang Saya",
       title: "Engineer yang menghadirkan produk digital andal secara end to end.",
-      description: "Saya adalah Software Engineer di Bekasi dengan pengalaman lebih dari 3 tahun di industri IT pada sektor software house, kesehatan (healthcare), konsultasi IT, dan infrastruktur. Fokus utama saya berada di pengembangan backend menggunakan Laravel, CodeIgniter, dan Node Js, sembari memperluas keahlian ke pengembangan fullstack modern serta integrasi AI untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien dan terukur.\n\nRekam jejak saya mencakup pengembangan SmartERP, platform pendaftaran online di beberapa rumah sakit daerah, aplikasi koperasi, e-commerce, sistem manajemen proyek, hingga pengelolaan anggaran internal. Dalam setiap proyek, saya terbiasa menangani siklus pengembangan secara menyeluruh mulai dari analisis kebutuhan, perancangan arsitektur basis data, pembuatan fitur dan integrasi API, hingga pemeliharaan serta optimasi performa di lingkungan produksi.\n\nBagi saya, membangun produk digital dengan bahasa pemrograman atau framework yang berbeda bukanlah hambatan. Intinya terletak pada kemampuan membaca kebutuhan bisnis yang kompleks dan mewujudkannya menjadi sistem yang andal, aman, serta memudahkan pekerjaan pengguna.",
+      description: "Saya adalah Software Engineer di Bekasi dengan pengalaman lebih dari 3 tahun di industri IT pada sektor software house, kesehatan (healthcare), konsultasi IT, dan infrastruktur. Fokus utama saya berada di pengembangan backend menggunakan Laravel, CodeIgniter, dan Node.js, sembari memperluas keahlian ke pengembangan fullstack modern serta integrasi AI untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien dan terukur.\n\nRekam jejak saya mencakup pengembangan SmartERP, platform pendaftaran online di beberapa rumah sakit daerah, aplikasi koperasi, e-commerce, sistem manajemen proyek, hingga pengelolaan anggaran internal. Dalam setiap proyek, saya terbiasa menangani siklus pengembangan secara menyeluruh mulai dari analisis kebutuhan, perancangan arsitektur basis data, pembuatan fitur dan integrasi API, hingga pemeliharaan serta optimasi performa di lingkungan produksi.\n\nBagi saya, membangun produk digital dengan bahasa pemrograman atau framework yang berbeda bukanlah hambatan. Intinya terletak pada kemampuan membaca kebutuhan bisnis yang kompleks dan mewujudkannya menjadi sistem yang andal, aman, serta memudahkan pekerjaan pengguna.",
       infoCards: [
         {
           id: "experience",
@@ -424,7 +424,7 @@ export const translations = {
             "Memantau dan memberikan dukungan teknis untuk menyelesaikan berbagai kendala pada situs web entitas perusahaan yang dibangun menggunakan WordPress CMS.",
             "Berkolaborasi dengan developer dan vendor pihak ketiga dalam memelihara infrastruktur TI agar masalah yang berulang dapat dicegah, sekaligus terus melacak bug melalui sistem ticketing guna mendukung pengembangan fitur baru serta pelaporan optimasi sistem."
           ],
-          tech: "PHP MVC PDO · PHP Native · Codeigniter · Next Js · Bootstrap · Tailwind Css · Jquery · Javascript · Mysql · Wordpress · Github · API Integrasi"
+          tech: "PHP MVC PDO · PHP Native · Codeigniter · Next.js · Bootstrap · Tailwind Css · jQuery · Javascript · Mysql · Wordpress · Github · API Integrasi"
         },
         {
           role: "IT Software Development - Abudisa Perkasa Indonesia, (Fulltime Remote)",
@@ -435,7 +435,7 @@ export const translations = {
             "Meningkatkan efisiensi dan keandalan basis data melalui pemantauan, pemeliharaan, serta upaya optimasi berkelanjutan guna mendukung pengelolaan data yang akurat dan performa aplikasi yang stabil.",
             "Berkolaborasi dengan developer dan vendor pihak ketiga dalam memelihara infrastruktur TI agar masalah yang berulang dapat dicegah, sekaligus terus melacak bug melalui sistem ticketing guna mendukung pengembangan fitur baru serta pelaporan optimasi sistem."
           ],
-          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · Jquery · Mysql · Github"
+          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · jQuery · Mysql · Github"
         },
         {
           role: "Fullstack Development - Freelance (Onsite) / Fulltime Remote",
@@ -446,7 +446,7 @@ export const translations = {
             "Melakukan analisis kebutuhan dan mengoptimalkan sistem berbasis web untuk platform pengaduan publik EDUMAS guna meningkatkan performa layanan serta pengalaman pengguna.",
             "Membangun situs web Sisdokes (Sistem Informasi Kedokteran dan Kesehatan) Sumatera Barat berdasarkan rancangan desain (UI) yang telah ditetapkan, terstruktur dan mudah diakses oleh petugas maupun publik. Sistem ini dirancang untuk memfasilitasi pencatatan serta pemantauan data masyarakat yang terdampak COVID-19 secara terpusat di berbagai wilayah kabupaten/kota di Sumatera Barat. Situs web ini mencakup halaman antarmuka yang fungsional, alur input dan pembaruan data per daerah yang rapi, hingga penyajian rekapitulasi data kasus guna membantu pemangku kepentingan memantau perkembangan kondisi di lapangan secara lebih cepat, akurat, dan terintegrasi."
           ],
-          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · Jquery · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
+          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · jQuery · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
         },
         {
           role: "Programmer - Galeri Teknologi Bersama,",
@@ -470,7 +470,7 @@ export const translations = {
           href: "https://tabuku.id/",
           image: "/img/tabuku.jpg",
           judul: "Tabuku",
-          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL · Custom Design",
+          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL · Custom Design",
           desc: "Platform e-commerce buku anak terintegrasi yang dirancang untuk menyederhanakan manajemen produk, pemrosesan pesanan, serta transaksi digital secara efisien.",
         },
         {
@@ -484,21 +484,21 @@ export const translations = {
           href: "https://asosiasisampah.co.id/",
           image: "/img/web-apsi.png",
           judul: "APSI",
-          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL",
+          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL",
           desc: "Sistem informasi berbasis web sekaligus platform manajemen penjualan dan inventaris yang dirancang untuk bisnis daur ulang. Sistem ini menyederhanakan pengelolaan stok, transaksi penjualan, dan pelacakan inventaris, sehingga memudahkan pemilik usaha mengelola operasional dengan lebih efisien. Dengan menyediakan manajemen data terpusat dan pelaporan operasional, platform ini membantu meningkatkan akurasi inventaris, mengoptimalkan proses bisnis, serta mendukung pengambilan keputusan yang tepat. Proyek ini menunjukkan pengembangan solusi yang fungsional dan ramah pengguna sesuai kebutuhan industri daur ulang.",
         },
         {
           href: "https://kopaci-or-id.netlify.app/",
           image: "/img/kopaci.jpg",
           judul: "Kopaci",
-          tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
+          tech: "Next.js · PHP Native · MySQL · jQuery · Javascript · Tailwind CSS · Bootstrap",
           desc: "Platform internal perusahaan yang dirancang untuk menyederhanakan pengelolaan data anggota, transaksi simpan pinjam, serta pelaporan keuangan bagi koperasi karyawan.",
         },
         {
           href:"https://pos-chatbot.netlify.app/",
           image: "/img/nexpos.jpg",
           judul: "Nexpos",
-          tech: "Next JS · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI Integration",
           desc: "Chatbot Point of Sale berbasis AI yang dikembangkan untuk mengotomatiskan pengecekan stok realtime, pelaporan omzet, audit anomali transaksi, pelacakan invoice dan bantuan SOP ritel",  
         },
       ]

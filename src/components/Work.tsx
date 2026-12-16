@@ -77,19 +77,21 @@ export function Work({ t }: WorkProps) {
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent group-hover:from-[#050d16]/95 group-hover:via-[#06101a]/85 group-hover:to-[#06101a]/75 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]" />
 
             {/* Card Content */}
-            <div className="relative z-10 h-full p-5 flex flex-col justify-end">
-              <div className="translate-y-12 group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform">
+            <div className="relative z-10 h-full px-5 pb-8 pt-5 flex flex-col justify-end">
+              <div>
                 <h3 className="font-sans text-lg md:text-xl font-bold tracking-tight text-white leading-snug">
                   {card.judul}
                 </h3>
 
-                <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] delay-75">
-                  <p className="text-[11px] font-medium text-[#4da3ff] leading-snug mt-1 line-clamp-2">
-                    {card.tech}
-                  </p>
-                  <p className="text-[11px] text-[#e5e7eb]/90 leading-relaxed mt-1.5 line-clamp-4">
-                    {card.desc}
-                  </p>
+                <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
+                  <div className="overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] delay-75">
+                    <p className="text-[11px] font-medium text-[#4da3ff] leading-snug mt-1.5 line-clamp-2">
+                      {card.tech}
+                    </p>
+                    <p className="text-[11px] text-[#e5e7eb]/90 leading-relaxed mt-1.5 pr-1.5 max-h-[68px] overflow-y-auto [scrollbar-width:thin] [scrollbar-color:white_transparent] [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-white hover:[&::-webkit-scrollbar-thumb]:bg-zinc-200">
+                      {card.desc}
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>

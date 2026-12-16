@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useSyncExternalStore } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { Stack } from "@/components/Stack";
@@ -13,22 +13,40 @@ import { translations } from "./data/translations";
 
 type Lang = "EN" | "ID";
 
-function getInitialLang(): Lang {
-  if (typeof window === "undefined") return "EN";
-  const savedLang = window.localStorage.getItem("preferredLang");
+const LANG_STORAGE_KEY = "preferredLang";
+const LANG_CHANGE_EVENT = "preferred-lang-change";
+
+function subscribeLang(callback: () => void) {
+  window.addEventListener("storage", callback);
+  window.addEventListener(LANG_CHANGE_EVENT, callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener(LANG_CHANGE_EVENT, callback);
+  };
+}
+
+function getClientLangSnapshot(): Lang {
+  const savedLang = window.localStorage.getItem(LANG_STORAGE_KEY);
   return savedLang === "EN" || savedLang === "ID" ? savedLang : "EN";
 }
 
+function getServerLangSnapshot(): Lang {
+  return "EN";
+}
+
 export default function Home() {
-  // State bahasa dengan default 'EN' (atau nilai tersimpan di localStorage)
-  const [lang, setLang] = useState<Lang>(getInitialLang);
+  const lang = useSyncExternalStore(
+    subscribeLang,
+    getClientLangSnapshot,
+    getServerLangSnapshot
+  );
 
   // Ambil data terjemahan sesuai bahasa aktif (fallback ke EN jika data tidak ada)
   const t = translations[lang] || translations["EN"];
 
   const handleLanguageChange = (newLang: Lang) => {
-    setLang(newLang);
-    window.localStorage.setItem("preferredLang", newLang);
+    window.localStorage.setItem(LANG_STORAGE_KEY, newLang);
+    window.dispatchEvent(new Event(LANG_CHANGE_EVENT));
   };
 
   return (

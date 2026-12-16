@@ -36,7 +36,7 @@ const skillCategories: SkillCategory[] = [
         <line x1="12" y1="22.08" x2="12" y2="12" />
       </svg>
     ),
-    skills: ["CodeIgniter", "Laravel", "Node Js"],
+    skills: ["CodeIgniter", "Laravel", "Node.js"],
   },
   {
     title: "Frontend",
@@ -47,10 +47,10 @@ const skillCategories: SkillCategory[] = [
         <path d="M9 21V9" />
       </svg>
     ),
-    skills: ["Next Js", "Bootstrap", "Tailwind CSS", "Jquery", "Ajax", "Highcharts"],
+    skills: ["React", "Next.js", "Bootstrap", "Tailwind CSS", "jQuery", "AJAX", "Highcharts"],
   },
   {
-    title: "Databases",
+    title: "Database",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
         <ellipse cx="12" cy="5" rx="9" ry="3" />
@@ -77,7 +77,7 @@ const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: "Tools / DevOps",
+    title: "Tools & Workflow",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
         <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
@@ -101,7 +101,7 @@ const skillCategories: SkillCategory[] = [
       </svg>
     ),
     skills: [
-      "Cross Functional Collaboration",
+      "Cross-Functional Collaboration",
       "Incident Triage & Root Cause Analysis (RCA)",
       "Distributed Remote Team",
     ],
