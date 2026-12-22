@@ -158,7 +158,7 @@ export const translations = {
           period: "Jan 2021 - Jun 2023",
           description: [
             "Built, developed, and implemented hospital registration systems (Sipandawa & Sisdarlin) to improve patient onboarding efficiency and support service digitalization across multiple hospitals in various regions.",
-            "Built end to end web based solutions for MTM (ICT Provider) including a ticketing system to digitize daily operations, centralize operational records and optimize user workflows for faster task execution and improved system usability.",
+            "Designed and developed an end to end web platform and ticketing system for MTM (an ICT service provider) to digitalize daily activities, centralize operational data and accelerate user workflows.",
             "Conducted requirements analysis and optimized the web based system for the EDUMAS public complaint platform to improve service performance and user experience.",
             "Built the Sisdokes (Medical and Health Information System) West Sumatra website based on established, well structured, and accessible UI design specifications for both operators and the public. The system was designed to centralize the recording and regional monitoring of COVID-19 cases across regencies and cities throughout West Sumatra. The website encompasses functional interface pages, structured regional data-entry and update workflows, and case data recapitulation displays to help stakeholders monitor field developments faster, more accurately and in an integrated manner."
           ],
@@ -193,7 +193,7 @@ export const translations = {
           href:"https://nexuusops.netlify.app/",
           image: "/img/nexusops.png",
           judul: "Nexus Ops",
-          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI API Integration",
           desc: "An AI based system designed to extract operational data and automate project summaries, action items, root cause analyses, post mortem drafts and blocker escalations.",  
         },
         {
@@ -214,7 +214,7 @@ export const translations = {
           href:"https://pos-chatbot.netlify.app/",
           image: "/img/nexpos.jpg",
           judul: "Nexpos",
-          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI API Integration",
           desc: "An AI based Point of Sale chatbot developed to automate realtime stock checks, revenue reporting, transaction anomaly audits, invoice tracking and retail SOP assistance.",  
         },
       ]
@@ -281,7 +281,13 @@ export const translations = {
     footer: { 
       greeting: "Designing secure, scalable systems to turn complex business requirements into efficient digital products.",
       titlenav: "Links",
-      titlecntct: "Contact"
+      titlecntct: "Contact",
+      nav: {
+        about: "About",
+        stack: "Stack",
+        work: "Work",
+        experience: "Experience",
+      },
     }
   },
   ID: {
@@ -435,18 +441,18 @@ export const translations = {
             "Meningkatkan efisiensi dan keandalan basis data melalui pemantauan, pemeliharaan, serta upaya optimasi berkelanjutan guna mendukung pengelolaan data yang akurat dan performa aplikasi yang stabil.",
             "Berkolaborasi dengan developer dan vendor pihak ketiga dalam memelihara infrastruktur TI agar masalah yang berulang dapat dicegah, sekaligus terus melacak bug melalui sistem ticketing guna mendukung pengembangan fitur baru serta pelaporan optimasi sistem."
           ],
-          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · jQuery · Mysql · Github"
+          tech: "PHP · Codeigniter · Javascript · Custom Design · Bootstrap · jQuery (AJAX) · Mysql · Github"
         },
         {
           role: "Fullstack Development - Freelance (Onsite) / Fulltime Remote",
           period: "Jan 2021 - Jun 2023",
           description: [
             "Membangun, mengembangkan, dan mengimplementasikan sistem pendaftaran rumah sakit (Sipandawa & Sisdarlin) guna meningkatkan efisiensi proses pendaftaran pasien serta mendukung digitalisasi layanan di berbagai rumah sakit di sejumlah daerah.",
-            "Membangun solusi berbasis web secara end-to-end untuk MTM (Penyedia Layanan ICT) termasuk sistem ticketing—guna mendigitalisasi operasional harian, memusatkan pencatatan data operasional, serta mengoptimalkan alur kerja pengguna agar penyelesaian tugas lebih cepat dan sistem lebih mudah digunakan.",
+            "Merancang dan mengembangkan platform web end to end beserta sistem ticketing untuk MTM (penyedia layanan ICT) guna mendigitalisasi aktivitas operasional sehari-hari, memusatkan data operasional, serta mempercepat alur kerja pengguna.",
             "Melakukan analisis kebutuhan dan mengoptimalkan sistem berbasis web untuk platform pengaduan publik EDUMAS guna meningkatkan performa layanan serta pengalaman pengguna.",
             "Membangun situs web Sisdokes (Sistem Informasi Kedokteran dan Kesehatan) Sumatera Barat berdasarkan rancangan desain (UI) yang telah ditetapkan, terstruktur dan mudah diakses oleh petugas maupun publik. Sistem ini dirancang untuk memfasilitasi pencatatan serta pemantauan data masyarakat yang terdampak COVID-19 secara terpusat di berbagai wilayah kabupaten/kota di Sumatera Barat. Situs web ini mencakup halaman antarmuka yang fungsional, alur input dan pembaruan data per daerah yang rapi, hingga penyajian rekapitulasi data kasus guna membantu pemangku kepentingan memantau perkembangan kondisi di lapangan secara lebih cepat, akurat, dan terintegrasi."
           ],
-          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · jQuery · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
+          tech: "PHP · Codeigniter · Laravel · Custom Design · Bootstrap · Javascript · jQuery (AJAX) · Mysql · SQL Server 2008 R2 · PostgreSql · Gitlab"
         },
         {
           role: "Programmer - Galeri Teknologi Bersama,",
@@ -457,7 +463,7 @@ export const translations = {
             "Mengintegrasikan REST API untuk menghubungkan sistem perangkat lunak secara mulus dengan sistem penomoran antrean cetak.",
             "Mengotomatiskan proses pelaporan PDF dan melakukan pengujian aplikasi secara menyeluruh guna menjamin rilis berkualitas tinggi."
           ],
-          tech: "PHP · Codeigniter · Custom Design · Bootstrap · Javascript · Mysql · RESTful API · Gitlab"
+          tech: "PHP · Codeigniter · Custom Design · Bootstrap · Javascript · jQuery (AJAX) · Mysql · RESTful API · Gitlab"
         }
       ]
     },
@@ -470,35 +476,35 @@ export const translations = {
           href: "https://tabuku.id/",
           image: "/img/tabuku.jpg",
           judul: "Tabuku",
-          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL · Custom Design",
+          tech: "Codeigniter · Javascript · jQuery (AJAX) · Bootstrap · MySQL · Custom Design",
           desc: "Platform e-commerce buku anak terintegrasi yang dirancang untuk menyederhanakan manajemen produk, pemrosesan pesanan, serta transaksi digital secara efisien.",
         },
         {
           href: "https://nexuusops.netlify.app/",
           image: "/img/nexusops.png",
           judul: "Nexus Ops",
-          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · Tailwind CSS · MySQL · AI API Integration",
           desc: "Sistem berbasis AI yang dirancang untuk mengekstrak data operasional serta mengotomatiskan ringkasan proyek, action item, analisis akar masalah, draf post mortem, dan eskalasi hambatan (blocker)",
         },
         {
           href: "https://asosiasisampah.co.id/",
           image: "/img/web-apsi.png",
           judul: "APSI",
-          tech: "Codeigniter · Javascript · jQuery · Bootstrap · MySQL",
+          tech: "Codeigniter · Javascript · jQuery (AJAX) · Bootstrap · MySQL",
           desc: "Sistem informasi berbasis web sekaligus platform manajemen penjualan dan inventaris yang dirancang untuk bisnis daur ulang. Sistem ini menyederhanakan pengelolaan stok, transaksi penjualan, dan pelacakan inventaris, sehingga memudahkan pemilik usaha mengelola operasional dengan lebih efisien. Dengan menyediakan manajemen data terpusat dan pelaporan operasional, platform ini membantu meningkatkan akurasi inventaris, mengoptimalkan proses bisnis, serta mendukung pengambilan keputusan yang tepat. Proyek ini menunjukkan pengembangan solusi yang fungsional dan ramah pengguna sesuai kebutuhan industri daur ulang.",
         },
         {
           href: "https://kopaci-or-id.netlify.app/",
           image: "/img/kopaci.jpg",
           judul: "Kopaci",
-          tech: "Next.js · PHP Native · MySQL · jQuery · Javascript · Tailwind CSS · Bootstrap",
+          tech: "Next.js · PHP Native · MySQL · jQuery (AJAX) · Javascript · Tailwind CSS · Bootstrap",
           desc: "Platform internal perusahaan yang dirancang untuk menyederhanakan pengelolaan data anggota, transaksi simpan pinjam, serta pelaporan keuangan bagi koperasi karyawan.",
         },
         {
-          href:"https://pos-chatbot.netlify.app/",
+          href:"https://pos-chatbot.netlify.app/", 
           image: "/img/nexpos.jpg",
           judul: "Nexpos",
-          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI Integration",
+          tech: "Next.js · TypeScript · MySQL · Tailwind CSS · AI API Integration",
           desc: "Chatbot Point of Sale berbasis AI yang dikembangkan untuk mengotomatiskan pengecekan stok realtime, pelaporan omzet, audit anomali transaksi, pelacakan invoice dan bantuan SOP ritel",  
         },
       ]
@@ -565,7 +571,13 @@ export const translations = {
     footer: { 
       greeting: "Merancang sistem yang aman dan scalable untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien.",
       titlenav: "Tautan",
-      titlecntct: "Kontak"
+      titlecntct: "Kontak",
+      nav: {
+        about: "Tentang",
+        stack: "Perangkat",
+        work: "Karya",
+        experience: "Pengalaman",
+      },
     }
   },
 };

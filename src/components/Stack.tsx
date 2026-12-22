@@ -47,7 +47,7 @@ const skillCategories: SkillCategory[] = [
         <path d="M9 21V9" />
       </svg>
     ),
-    skills: ["React", "Next.js", "Bootstrap", "Tailwind CSS", "jQuery", "AJAX", "Highcharts"],
+    skills: ["React", "Next.js", "Tailwind CSS", "Bootstrap", "jQuery (AJAX)", "Highcharts"],
   },
   {
     title: "Database",
@@ -113,7 +113,7 @@ export function TechnicalStack({ t }: TechnicalStackProps) {
     <section id="stack" className="px-6 py-24 max-w-[1200px] mx-auto">
       {/* Header Label */}
       <div className="flex items-center gap-4 mb-8">
-        <span className="text-sm md:text-base font-bold italic uppercase tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
+        <span className="font-seriftext-sm md:text-base font-bold italic uppercase tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
           {t?.greeting}
         </span>
         <hr className="flex-1 border-0 border-t border-white/80 dark:border-white/75 transition-colors duration-300 mt-3" />
@@ -124,7 +124,7 @@ export function TechnicalStack({ t }: TechnicalStackProps) {
         <h3 className="font-serif text-2xl md:text-4xl text-white tracking-tight mb-3">
           {t?.title}
         </h3>
-        <p className="text-zinc-400 text-sm md:text-base leading-relaxed">
+        <p className="font-serif text-zinc-400 text-sm md:text-base leading-relaxed">
           {t?.subtitle}
         </p>
       </div>
@@ -154,7 +154,7 @@ export function TechnicalStack({ t }: TechnicalStackProps) {
               {category.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-zinc-300 group-hover:border-white/20 group-hover:text-white transition-colors"
+                  className="font-serif px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-zinc-300 group-hover:border-white/20 group-hover:text-white transition-colors"
                 >
                   {skill}
                 </span>

@@ -43,7 +43,7 @@ export function About({ t }: AboutProps) {
     <section id="about-me" className="px-6 py-32 max-w-[1200px] mx-auto">
       {/* Header Label */}
       <div className="flex items-center gap-4 mb-8">
-        <span className="text-sm md:text-base font-bold uppercase italic tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
+        <span className="font-serif text-sm md:text-base font-bold uppercase italic tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
           {t?.greeting}
         </span>
         <hr className="flex-1 border-0 border-t border-white/80 dark:border-white/75 transition-colors duration-300 mt-3" />
@@ -72,7 +72,7 @@ export function About({ t }: AboutProps) {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
-          className="lg:col-span-6 flex flex-col gap-6 text-zinc-300 text-sm md:text-base leading-relaxed"
+          className="lg:col-span-6 flex flex-col gap-6 font-serif text-zinc-300 text-sm md:text-base leading-relaxed"
         >
           {paragraphs.map((paragraph, index) => (
             <motion.p key={index} variants={item}>
@@ -97,10 +97,10 @@ export function About({ t }: AboutProps) {
               </div>
 
               <div className="min-w-0">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-zinc-400">
+                <p className="text-[11px] font-serif font-semibold uppercase tracking-[0.12em] text-zinc-400">
                   {card.label}
                 </p>
-                <p className="text-sm sm:text-base font-bold text-white mt-0.5">
+                <p className="text-sm sm:text-base font-serif font-bold text-white mt-0.5">
                   {card.value}
                 </p>
               </div>

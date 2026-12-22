@@ -3,12 +3,22 @@
 import { useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
+export interface NavItem {
+  nav: string[];
+}
+
 interface FooterProps {
   t?: {
     greeting?: string;
     titlenav?: string;
     titlecntct?: string;
     titlebutton?: string;
+    nav?: {
+      about?: string;
+      stack?: string;
+      work?: string;
+      experience?: string;
+    };
   };
 }
 
@@ -31,6 +41,13 @@ export function Footer({ t }: FooterProps) {
     });
   };
 
+  const navLinks = [
+    { href: "#about-me", label: t?.nav?.about ?? "About" },
+    { href: "#stack", label: t?.nav?.stack ?? "Stack" },
+    { href: "#work", label: t?.nav?.work ?? "Work" },
+    { href: "#experience", label: t?.nav?.experience ?? "Experience" },
+  ];
+
   return (
     <footer ref={containerRef} id="contact" className="relative bg-[#0a0a0a] pt-32 overflow-hidden border-t border-white/10 mt-10">
       <div className="px-6 max-w-[1200px] mx-auto relative z-10">
@@ -44,7 +61,7 @@ export function Footer({ t }: FooterProps) {
               <span className="font-serif text-xl tracking-tight leading-none font-bold text-white">Dhymas</span>
             </div>
             <div className="space-y-2">
-              <p className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors" data-hover="true">
+              <p className="inline-flex items-center gap-2 font-serif text-gray-400 hover:text-white transition-colors" data-hover="true">
                 {t?.greeting}
               </p>
             </div>
@@ -66,7 +83,7 @@ export function Footer({ t }: FooterProps) {
                   <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                   <circle cx="12" cy="10" r="3" />
                 </svg>
-                <span>Bekasi, Indonesia</span>
+                <span className="font-serif">Bekasi, Indonesia</span>
               </p>
             </div>
             {/* Div Socmed dengan paragraf tersendiri */}
@@ -159,21 +176,24 @@ export function Footer({ t }: FooterProps) {
             </div>
           </div>
           <div className="md:col-span-4 space-y-4">
-            <p className="text-gray-500 mb-4 text-xs uppercase tracking-widest">{t?.titlenav}</p>
+            <p className="font-serif text-gray-500 mb-4 text-xs uppercase tracking-widest">{t?.titlenav}</p>
             <ul className="space-y-4">
-              <li><a href="#about-me" className="text-gray-300 hover:text-white transition-colors" data-hover="true">About</a></li>
-              <li><a href="#stack" className="text-gray-300 hover:text-white transition-colors" data-hover="true">Stack</a></li>
-              <li><a href="#work" className="text-gray-300 hover:text-white transition-colors" data-hover="true">Work</a></li>
-              <li><a href="#experience" className="text-gray-300 hover:text-white transition-colors" data-hover="true">Experience</a></li>
+              {navLinks.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className="font-serif text-gray-300 hover:text-white transition-colors" data-hover="true">
+                    {item.label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
           <div className="md:col-span-4 space-y-2">
-            <p className="text-gray-500 mb-4 text-xs uppercase tracking-widest">{t?.titlecntct}</p>
-            <a href="https://wa.me/6285925395074" target="__blank" className="text-white hover:text-gray-300 transition-colors block text-base" data-hover="true">+62 859-2539-5074</a>
-            <a href="mailto:dhymasnandayusuf@gmail.com" className="text-white text-lg hover:text-gray-300 transition-colors block" data-hover="true">dhymasnandayusuf@gmail.com</a>
+            <p className="font-serif text-gray-500 mb-4 text-xs uppercase tracking-widest">{t?.titlecntct}</p>
+            <a href="https://wa.me/6285925395074" target="__blank" className="font-serif text-white hover:text-gray-300 transition-colors block text-base" data-hover="true">+62 859-2539-5074</a>
+            <a href="mailto:dhymasnandayusuf@gmail.com" className="font-serif text-white text-lg hover:text-gray-300 transition-colors block" data-hover="true">dhymasnandayusuf@gmail.com</a>
           </div>
         </div>
-        <div className="py-8 flex flex-col sm:flex-row justify-between items-center text-xs text-white gap-4 relative z-20">
+        <div className="py-8 flex flex-col sm:flex-row justify-between font-serif items-center text-xs text-white gap-4 relative z-20">
           <p>© {currentYear} Dhymas Nanda. All rights reserved.</p>
         </div>
       </div>

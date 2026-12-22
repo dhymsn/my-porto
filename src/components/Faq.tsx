@@ -47,7 +47,7 @@ export function Faq({ t }: FaqProps) {
               <br className="hidden lg:block" />
               {t?.titleRegular}
             </h2>
-            <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed max-w-sm">
+            <p className="font-serif text-xs sm:text-sm text-zinc-400 leading-relaxed max-w-sm">
               {t?.subtitle}
             </p>
           </div>
@@ -56,7 +56,7 @@ export function Faq({ t }: FaqProps) {
             <a
               href="#contact"
               data-hover="true"
-              className="group inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-white bg-white/[0.04] hover:bg-white hover:text-black border border-white/15 rounded-full px-5 py-2.5 transition-all duration-300"
+              className="group inline-flex items-center gap-2 text-xs sm:text-sm font-serif font-medium text-white bg-white/[0.04] hover:bg-white hover:text-black border border-white/15 rounded-full px-5 py-2.5 transition-all duration-300"
             >
               <span>{t?.ctaText}</span>
               <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -105,7 +105,7 @@ export function Faq({ t }: FaqProps) {
                       {itemNumber}
                     </span>
                     <span
-                      className={`text-sm sm:text-base md:text-[17px] leading-snug tracking-wide transition-colors duration-300 ${
+                      className={`text-sm sm:text-base md:text-[17px] font-serif leading-snug tracking-wide transition-colors duration-300 ${
                         isOpen
                           ? "text-white font-medium"
                           : "text-zinc-200 font-normal group-hover:text-white"
@@ -142,7 +142,7 @@ export function Faq({ t }: FaqProps) {
                       className="overflow-hidden"
                     >
                       <div className="px-6 pb-6 md:px-7 md:pb-7 pt-3 pl-14 md:pl-16 border-t border-white/5">
-                        <p className="text-xs sm:text-[13.5px] text-zinc-300 leading-relaxed">
+                        <p className="font-serif text-xs sm:text-[13.5px] text-zinc-300 leading-relaxed">
                           {faq.answer}
                         </p>
 
@@ -150,7 +150,7 @@ export function Faq({ t }: FaqProps) {
                         {faq.highlights && faq.highlights.length > 0 && (
                           <ul className="list-disc pl-4 mt-3.5 space-y-1.5 text-xs sm:text-[13px] text-zinc-400 marker:text-zinc-500">
                             {faq.highlights.map((point, idx) => (
-                              <li key={idx} className="pl-1">
+                              <li key={idx} className="pl-1 font-serif">
                                 {point}
                               </li>
                             ))}

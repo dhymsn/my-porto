@@ -36,7 +36,7 @@ export function Experience({ t }: ExperienceProps) {
     >
       {/* Header Label */}
       <div className="flex items-center gap-4 mb-8">
-        <span className="text-sm md:text-base font-bold italic uppercase tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
+        <span className="font-serif text-sm md:text-base font-bold italic uppercase tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
           {t?.greeting ?? t?.badge}
         </span>
         <hr className="flex-1 border-0 border-t border-white/80 dark:border-white/75 transition-colors duration-300 mt-3" />
@@ -47,7 +47,7 @@ export function Experience({ t }: ExperienceProps) {
         <h3 className="font-serif text-xl md:text-2xl font-bold text-white tracking-tight mb-2.5">
           {t?.title}
         </h3>
-        <p className="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+        <p className="font-serif text-zinc-400 text-xs sm:text-sm leading-relaxed">
           {t?.subtitle}
         </p>
       </div>
@@ -99,7 +99,7 @@ export function Experience({ t }: ExperienceProps) {
                 className="w-full flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-4 px-6 py-5 md:px-7 md:py-6 text-left cursor-pointer"
               >
                 {/* Role Title (Kiri) */}
-                <h4 className="font-sans text-sm sm:text-base md:text-[17px] font-medium text-zinc-100 group-hover:text-white leading-snug transition-colors">
+                <h4 className="font-serif text-sm sm:text-base md:text-[17px] font-medium text-zinc-100 group-hover:text-white leading-snug transition-colors">
                   {job.role}
                 </h4>
 
@@ -134,7 +134,7 @@ export function Experience({ t }: ExperienceProps) {
                       {/* Bullet Points */}
                       <ul className="list-disc pl-4 space-y-2 text-xs sm:text-[13px] text-zinc-300 leading-relaxed mb-5 marker:text-zinc-500">
                         {job.description.map((descItem, idx) => (
-                          <li key={idx} className="pl-1">
+                          <li key={idx} className="pl-1 font-serif">
                             {descItem}
                           </li>
                         ))}

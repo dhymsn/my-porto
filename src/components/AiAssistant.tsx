@@ -102,6 +102,7 @@ export default function AiAssistant() {
       return (
         <span
           key={lineIdx}
+          className="font-serif"
           style={{
             display: "block",
             marginBottom: line.trim() ? "4px" : "8px",
@@ -112,6 +113,7 @@ export default function AiAssistant() {
               return (
                 <strong
                   key={partIdx}
+                  className="font-serif"
                   style={{ color: "#ffffff", fontWeight: "600" }}
                 >
                   {part.slice(2, -2)}
@@ -133,6 +135,7 @@ export default function AiAssistant() {
           onClick={() => setIsOpen(true)}
           onMouseEnter={() => setTriggerHover(true)}
           onMouseLeave={() => setTriggerHover(false)}
+          className="font-serif"
           style={{
             position: "fixed",
             bottom: "76px",
@@ -158,7 +161,7 @@ export default function AiAssistant() {
           }}
         >
           <Sparkles className="w-4 h-4 text-zinc-950" />
-          <span>{t[lang].buttonTrigger}</span>
+          <span className="font-serif">{t[lang].buttonTrigger}</span>
         </button>
       )}
 
@@ -184,7 +187,7 @@ export default function AiAssistant() {
               "0 24px 60px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08)",
             color: "#fafafa",
           }}
-          className="animate-in fade-in slide-in-from-bottom-5 duration-300"
+          className="font-serif animate-in fade-in slide-in-from-bottom-5 duration-300"
         >
           {/* Header */}
           <div
@@ -214,6 +217,7 @@ export default function AiAssistant() {
               </div>
               <div>
                 <h3
+                  className="font-serif"
                   style={{
                     margin: 0,
                     fontSize: "12.5px",
@@ -225,6 +229,7 @@ export default function AiAssistant() {
                   MY AI ASSISTANT
                 </h3>
                 <p
+                  className="font-serif"
                   style={{
                     margin: "2px 0 0 0",
                     fontSize: "11px",
@@ -242,6 +247,7 @@ export default function AiAssistant() {
               <button
                 onClick={toggleLanguage}
                 title="Switch Language"
+                className="font-serif"
                 style={{
                   background: "rgba(255, 255, 255, 0.06)",
                   border: "1px solid rgba(255, 255, 255, 0.14)",
@@ -259,7 +265,7 @@ export default function AiAssistant() {
                 }}
               >
                 <Globe className="w-3.5 h-3.5 text-zinc-300" />
-                <span>{lang.toUpperCase()}</span>
+                <span className="font-serif">{lang.toUpperCase()}</span>
               </button>
 
               <button
@@ -285,6 +291,7 @@ export default function AiAssistant() {
 
           {/* Chat Body */}
           <div
+            className="font-serif"
             style={{
               flex: 1,
               padding: "16px",
@@ -325,6 +332,7 @@ export default function AiAssistant() {
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <h4
+                  className="font-serif"
                   style={{
                     margin: "0 0 6px 0",
                     fontSize: "14px",
@@ -335,6 +343,7 @@ export default function AiAssistant() {
                   {t[lang].welcomeTitle}
                 </h4>
                 <p
+                  className="font-serif"
                   style={{
                     margin: "0 0 20px 0",
                     color: "#a1a1aa",
@@ -361,6 +370,7 @@ export default function AiAssistant() {
                           : "What is Dhymas's tech stack?"
                       )
                     }
+                    className="font-serif"
                     style={{
                       width: "100%",
                       textAlign: "left",
@@ -384,6 +394,7 @@ export default function AiAssistant() {
                           : "Tell me about his work experience."
                       )
                     }
+                    className="font-serif"
                     style={{
                       width: "100%",
                       textAlign: "left",
@@ -412,6 +423,7 @@ export default function AiAssistant() {
                   }}
                 >
                   <div
+                    className="font-serif"
                     style={{
                       maxWidth: "85%",
                       padding: "11px 13px",
@@ -441,6 +453,7 @@ export default function AiAssistant() {
             {loading && (
               <div style={{ display: "flex", justifyContent: "flex-start" }}>
                 <div
+                  className="font-serif"
                   style={{
                     padding: "10px 13px",
                     borderRadius: "14px 14px 14px 4px",
@@ -477,6 +490,7 @@ export default function AiAssistant() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder={t[lang].placeholder}
+                className="font-serif"
                 style={{
                   flex: 1,
                   backgroundColor: "#16161a",

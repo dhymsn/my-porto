@@ -145,7 +145,7 @@ export function Hero({ t }: HeroProps) {
             </motion.span>
           </h3>
           <motion.div variants={item} className="flex flex-col gap-6 border-t border-white/14 pt-8 max-w-lg">
-            <p className="text-white text-sm leading-relaxed">
+            <p className="font-serif text-white text-sm leading-relaxed">
               {t?.description}
             </p>
             {/* Social & Contact Icons */}

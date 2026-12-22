@@ -26,7 +26,7 @@ export function Work({ t }: WorkProps) {
     <section id="work" className="px-6 py-24 max-w-[1200px] mx-auto">
       {/* Header Label */}
       <div className="flex items-center gap-4 mb-8">
-        <span className="text-sm md:text-base font-bold uppercase italic tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
+        <span className="font-serif text-sm md:text-base font-bold uppercase italic tracking-[0.15em] text-white transition-colors duration-300 shrink-0">
           {t?.greeting}
         </span>
         <hr className="flex-1 border-0 border-t border-white/80 dark:border-white/75 transition-colors duration-300 mt-3" />
@@ -41,7 +41,7 @@ export function Work({ t }: WorkProps) {
             </h2>
           )}
           {t?.subtitle && (
-            <p className="text-sm md:text-base text-zinc-400 leading-relaxed">
+            <p className="font-serif text-sm md:text-base text-zinc-400 leading-relaxed">
               {t.subtitle}
             </p>
           )}
@@ -79,7 +79,7 @@ export function Work({ t }: WorkProps) {
             {/* Card Content */}
             <div className="relative z-10 h-full px-5 pb-8 pt-5 flex flex-col justify-end">
               <div>
-                <h3 className="font-sans text-lg md:text-xl font-bold tracking-tight text-white leading-snug">
+                <h3 className="font-serif text-lg md:text-xl font-bold tracking-tight text-white leading-snug">
                   {card.judul}
                 </h3>
 
