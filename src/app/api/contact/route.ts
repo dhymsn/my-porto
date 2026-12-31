@@ -6,6 +6,69 @@ import { getCountryFromRequest } from "@/lib/geo";
 
 export const dynamic = "force-dynamic";
 
+const COUNTRY_CODE_TO_NAME: Record<string, string> = {
+  id: "indonesia",
+  my: "malaysia",
+  sg: "singapore",
+  th: "thailand",
+  vn: "vietnam",
+  ph: "philippines",
+  jp: "japan",
+  kr: "south korea",
+  cn: "china",
+  in: "india",
+  tw: "taiwan",
+  hk: "hong kong",
+  sa: "saudi arabia",
+  ae: "united arab emirates",
+  gb: "united kingdom",
+  uk: "united kingdom",
+  de: "germany",
+  fr: "france",
+  nl: "netherlands",
+  es: "spain",
+  it: "italy",
+  se: "sweden",
+  no: "norway",
+  ch: "switzerland",
+  pl: "poland",
+  us: "united states",
+  ca: "canada",
+  mx: "mexico",
+  br: "brazil",
+  ar: "argentina",
+  cl: "chile",
+  co: "colombia",
+  pe: "peru",
+  au: "australia",
+  nz: "new zealand",
+  za: "south africa",
+  ng: "nigeria",
+  eg: "egypt",
+  ke: "kenya",
+  ma: "morocco",
+};
+
+function normalizeCountry(rawCountry: string | null): string | null {
+  if (!rawCountry) return null;
+  const trimmed = rawCountry.trim();
+  if (!trimmed) return null;
+
+  const lower = trimmed.toLowerCase();
+  if (lower === "unknown" || lower === "localhost") {
+    return null;
+  }
+
+  if (COUNTRY_CODE_TO_NAME[lower]) {
+    return COUNTRY_CODE_TO_NAME[lower]
+      .split(" ")
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
+  }
+
+  return trimmed.slice(0, 100);
+}
+
 function getContinentFromCountry(country: string | null): string | null {
   if (!country) return null;
   const normalized = country.trim().toLowerCase();
@@ -111,10 +174,9 @@ export async function POST(req: NextRequest) {
 
     const ipAddress = getClientIp(req);
     const rawCountry = await Promise.resolve(getCountryFromRequest(req));
-    const country =
-      typeof rawCountry === "string" && rawCountry.trim()
-        ? rawCountry.trim().slice(0, 100)
-        : null;
+    const country = normalizeCountry(
+      typeof rawCountry === "string" ? rawCountry : null
+    );
     const continents = getContinentFromCountry(country);
 
     const [result] = await db.execute<ResultSetHeader>(
