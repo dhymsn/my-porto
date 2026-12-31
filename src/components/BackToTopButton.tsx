@@ -2,9 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 export function BackToTopButton() {
   const [visible, setVisible] = useState(false);
+
+  const pathname = usePathname();
+  if (pathname?.startsWith("/admin")) return null;
 
   useEffect(() => {
     const onScroll = () => {

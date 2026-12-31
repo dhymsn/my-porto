@@ -8,6 +8,7 @@ import { About } from "@/components/About";
 import { Work } from "@/components/Work";
 import { Experience } from "@/components/Experience";
 import { Faq } from "@/components/Faq";
+import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { translations } from "./data/translations";
 
@@ -62,6 +63,7 @@ export default function Home() {
       <Work t={t.work} />
       <Experience t={t.experience} />
       <Faq t={t.faq} />
+      <Contact t={t.contact} />
       <Footer t={t.footer} />
     </main>
   );

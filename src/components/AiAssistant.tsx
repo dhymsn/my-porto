@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { Sparkles, Send, X, Bot, Globe } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 interface Message {
   role: "user" | "assistant";
@@ -16,6 +17,9 @@ export default function AiAssistant() {
   const [loading, setLoading] = useState(false);
   const [triggerHover, setTriggerHover] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
+
+  const pathname = usePathname();
+  if (pathname?.startsWith("/admin")) return null;
 
   const t = {
     id: {

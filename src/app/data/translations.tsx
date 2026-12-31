@@ -125,7 +125,7 @@ export const translations = {
     experience: {
       greeting: "EXPERIENCE",
       title: "Where I Make an Impact",
-      subtitle: "Experience is listed from the most recent. Alongside my full-time roles, I have also been involved in contract, part-time, and freelance work in parallel.",
+      subtitle: "Experience is listed from the most recent. Alongside my fulltime roles, I have also been involved in contract, part-time, and freelance work in parallel.",
       jobsdesc: [
         {
           role: "Fullstack Development - Bimasakti Seluler Indonesia, (Fulltime Remote)",
@@ -277,6 +277,61 @@ export const translations = {
           tags: ["System Modernization", "Performance Rescue", "Greenfield Builds"],
         },
       ],
+    },
+    contact: {
+      greeting: "Contact",
+      badge: "Contact",
+      title: "Let’s Build Something Reliable",
+      subtitle: "Reach out for consulting, project architecture, or general technical inquiries.",
+      email: "dhymasnandayusuf@gmail.com",
+      whatsapp: "+62 859-2539-5074",
+      location: "Bekasi, Indonesia",
+      timezone: "UTC+7 (WIB)",
+      availability:
+        "Available for immediate fulltime remote engagement and technical consulting.",
+      responseTime: "Standard response window is 24 hours (UTC+7).",
+      formTitle: "Send a message",
+      tabs: {
+        consulting: "Consulting / Project",
+        general: "General Inquiry",
+      },
+      labels: {
+        name: "Name",
+        email: "Email",
+        company: "Company / Organization",
+        topic: "Topic / Subject",
+        budget: "Estimated Budget",
+        timeline: "Target Timeline",
+        message: "Message",
+        submit: "Send message",
+        whatsapp: "Send via WhatsApp",
+        copyEmail: "Copy email",
+        copied: "Copied!",
+        chatWhatsapp: "Chat WhatsApp",
+      },
+      placeholders: {
+        name: "Your name",
+        email: "you@company.com",
+        company: "Company or studio (optional)",
+        topic: "e.g. Software Engineer / System Architecture",
+        message:
+          "Share your system constraints, role scope, or what you'd like to build.",
+      },
+      budgetOptions: [
+        { value: "Not yet defined", label: "Not yet defined" },
+        { value: "< $1,500", label: "< $1,500" },
+        { value: "$1,500 – $3,500", label: "$1,500 – $3,500" },
+        { value: "$3,500 – $7,500", label: "$3,500 – $7,500" },
+        { value: "> $7,000", label: "> $7,000" },
+      ],
+      timelineOptions: [
+        { value: "Immediate (< 2 weeks)", label: "Immediate (< 2 weeks)" },
+        { value: "1 month", label: "1 month" },
+        { value: "1 – 3 months", label: "1 – 3 months" },
+        { value: "Flexible", label: "Flexible" },
+      ],
+      submittedNotice:
+        "Message recorded. Connect your API endpoint in handleSubmit to send it live.",
     },
     footer: { 
       greeting: "Designing secure, scalable systems to turn complex business requirements into efficient digital products.",
@@ -567,6 +622,61 @@ export const translations = {
           tags: ["Optimalisasi Sistem Lama", "Peningkatan Performa", "Produk Baru dari Nol"],
         },
       ],
+    },
+    contact: {
+      greeting: "Kontak",
+      badge: "Kontak",
+      title: "Bangun Sistem yang Andal Bersama",
+      subtitle: "Hubungi saya untuk konsultasi teknis, arsitektur proyek, atau pertanyaan umum.",
+      email: "dhymasnandayusuf@gmail.com",
+      whatsapp: "+62 859-2539-5074",
+      location: "Bekasi, Indonesia",
+      timezone: "UTC+7 (WIB)",
+      availability:
+        "Tersedia untuk kerja remote penuh waktu segera dan konsultasi teknis.",
+      responseTime: "Estimasi balasan maksimal 24 jam (UTC+7).",
+      formTitle: "Kirim pesan",
+      tabs: {
+        consulting: "Konsultasi / Proyek",
+        general: "Pertanyaan Umum",
+      },
+      labels: {
+        name: "Nama",
+        email: "Email",
+        company: "Perusahaan / Organisasi",
+        topic: "Topik / Subjek",
+        budget: "Estimasi Budget",
+        timeline: "Target Waktu",
+        message: "Pesan",
+        submit: "Kirim pesan",
+        whatsapp: "Kirim via WhatsApp",
+        copyEmail: "Salin email",
+        copied: "Tersalin!",
+        chatWhatsapp: "Chat WhatsApp",
+      },
+      placeholders: {
+        name: "Nama Anda",
+        email: "anda@perusahaan.com",
+        company: "Nama perusahaan atau studio (opsional)",
+        topic: "cth. Software Engineer / Arsitektur Sistem",
+        message:
+          "Ceritakan batasan sistem, ruang lingkup peran, atau produk yang ingin dibangun.",
+      },
+      budgetOptions: [
+        { value: "Not yet defined", label: "Belum ditentukan" },
+        { value: "< $1,500", label: "< $1,500" },
+        { value: "$1,500 – $3,500", label: "$1,500 – $3,500" },
+        { value: "$3,500 – $7,500", label: "$3,500 – $7,500" },
+        { value: "> $7,000", label: "> $7,000" },
+      ],
+      timelineOptions: [
+        { value: "Immediate (< 2 weeks)", label: "Segera (< 2 minggu)" },
+        { value: "1 month", label: "1 bulan" },
+        { value: "1 – 3 months", label: "1 – 3 bulan" },
+        { value: "Flexible", label: "Fleksibel" },
+      ],
+      submittedNotice:
+        "Pesan tercatat. Hubungkan endpoint API di handleSubmit untuk mengirim secara langsung.",
     },
     footer: { 
       greeting: "Merancang sistem yang aman dan scalable untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien.",
