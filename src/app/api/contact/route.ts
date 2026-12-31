@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import type { ResultSetHeader } from "mysql2/promise";
 import { db } from "@/lib/db";
 import { getClientIp } from "@/lib/auth";
-import { getCountryFromRequest } from "@/lib/geo";
+import { getCountryFromRequest, getGeoFromRequest } from "@/lib/geo";
 
 export const dynamic = "force-dynamic";
 
@@ -173,11 +173,19 @@ export async function POST(req: NextRequest) {
     }
 
     const ipAddress = getClientIp(req);
-    const rawCountry = await Promise.resolve(getCountryFromRequest(req));
+    const geo =
+      typeof getGeoFromRequest === "function"
+        ? await Promise.resolve(getGeoFromRequest(req))
+        : null;
+    const rawCountry =
+      geo?.country ?? (await Promise.resolve(getCountryFromRequest(req)));
     const country = normalizeCountry(
       typeof rawCountry === "string" ? rawCountry : null
     );
-    const continents = getContinentFromCountry(country);
+    const continents =
+      (typeof geo?.continent === "string" && geo.continent.trim()
+        ? geo.continent.trim().slice(0, 100)
+        : null) || getContinentFromCountry(country);
 
     const [result] = await db.execute<ResultSetHeader>(
       `INSERT INTO contacts
