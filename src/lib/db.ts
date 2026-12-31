@@ -2,7 +2,7 @@
 import mysql, { type Pool } from "mysql2/promise";
 
 declare global {
-  // eslint-disable-next-line no-var
+   
   var __tidbPool: Pool | undefined;
 }
 
