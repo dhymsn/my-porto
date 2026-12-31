@@ -97,6 +97,7 @@ export async function PATCH(
     }
 
     try {
+      const country = (await getCountryFromRequest(req)) ?? "Unknown";
       await writeActivityLog({
         actorEmail: session.email,
         action: "CONTACT_STATUS_UPDATED",
@@ -104,7 +105,7 @@ export async function PATCH(
         targetId: contactId,
         details: `Status diubah menjadi ${status}`,
         ipAddress: getClientIp(req),
-        country: getCountryFromRequest(req),
+        country,
       });
     } catch (logErr) {
       console.error("Activity log failed (PATCH):", logErr);
@@ -149,6 +150,7 @@ export async function DELETE(
     }
 
     try {
+      const country = (await getCountryFromRequest(req)) ?? "Unknown";
       await writeActivityLog({
         actorEmail: session.email,
         action: "CONTACT_DELETED",
@@ -156,7 +158,7 @@ export async function DELETE(
         targetId: contactId,
         details: `Menghapus pesan kontak #${contactId}`,
         ipAddress: getClientIp(req),
-        country: getCountryFromRequest(req),
+        country,
       });
     } catch (logErr) {
       console.error("Activity log failed (DELETE):", logErr);
