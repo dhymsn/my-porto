@@ -31,7 +31,10 @@ export async function GET(req: NextRequest) {
       : "DESC";
   const offset = (page - 1) * pageSize;
 
-  const whereParts: string[] = [];
+  const whereParts: string[] = [
+    "action != 'ADMIN_LOGIN'",
+    "action != 'ADMIN_LOGOUT'",
+  ];
   const params: (string | number)[] = [];
 
   if (search) {
@@ -42,7 +45,7 @@ export async function GET(req: NextRequest) {
     params.push(like, like, like, like, like, like);
   }
 
-  const whereSql = whereParts.length ? `WHERE ${whereParts.join(" AND ")}` : "";
+  const whereSql = `WHERE ${whereParts.join(" AND ")}`;
 
   const [countRows] = await db.execute<RowDataPacket[]>(
     `SELECT COUNT(*) AS total FROM activity_logs ${whereSql}`,
